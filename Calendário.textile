@@ -1,6 +1,6 @@
 |_. Atividade |_. Nov-23 |_. Dez-23 |_. Jan-25 |_. Fev-25 |_. Mar-25 |_. Abr-25 |_. Mai-25 |_. Jun-25 |_. Jul-25 |_. Ago-25 |_. Set-25 |_. Out-25 |_. Nov-25 |
-| Desenvolvimento da Plataforma Web |⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️| | | | |
-| Desenvolvimento de Chatbot Inteligente |⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|||||
+| Desenvolvimento da Plataforma Web |❌|❌|🟩|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️| | | | |
+| Desenvolvimento de Chatbot Inteligente |❌|❌|❌|⬛️|⬛️|⬛️|⬛️|⬛️|⬛️|||||
 | Desenvolvimento de Business Intelligence (BI) ||||||||⬛️|⬛️|⬛️||||
 | Coleta de informações durante utilização dos discentes do BT do IMD ||||||||||⬛️|⬛️|⬛️||
 | Elaboração de relatório com resultados obtidos ||||||||||||⬛️|⬛️|
