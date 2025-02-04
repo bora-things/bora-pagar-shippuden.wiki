@@ -4,7 +4,7 @@
 | ? | FUN02 | ✅ Tirar dúvidas via chat | Discente | Alta | Pré-SIGAA | ? | ? |
 | ? | FUN03 | ✅ Buscar informações relevantes para tirar dúvidas | Simbora | Alta | Pré-SIGAA | ? | ? |
 | ? | FUN04 | ✅ Avaliar feedback | Simbora | Baixa | Pré-SIGAA | ? | ? |
-| ? | FUN05 | Realizar login | Discente | Alta | 2 | 14/02 | ? |
+| [#173](https://github.com/bora-things/bora-pagar-shippuden/issues/173) | FUN05 | Realizar login | Discente | Alta | 2 | 14/02 | ? |
 | ? | FUN06 | Visualizar semestres | Discente | Alta | ? | ? | ? |
 | ? | FUN07 | Buscar disciplina | Discente | Alta | ? | ? | ? |
 | ? | FUN08 | Detalhar disciplina | Discente | Alta | ? | ? | ? |
