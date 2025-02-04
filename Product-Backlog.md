@@ -23,7 +23,7 @@
 | ? | ? | Visualizar interesses de amigos | Discente | Alta | ? | ? | ? |
 | ? | ? | Visualizar concorrência em turmas | Discente | Alta | ? | ? | ? |
 | ? | ? | Resolver conflito de horário entre turmas | Discente | Média | ? | ? | ? |
-| ? | ? | Manter perfil * | Discente | Baixa | ? | ? | ? |
+| ? | ? | Visualizar perfil | Discente | Baixa | ? | ? | ? |
 | ? | ? | Adicionar feedback para docente | Discente | Baixa | ? | ? | ? |
 | ? | ? | Adicionar feedback para disciplina | Discente | Baixa | ? | ? | ? |
 | ? | ? | Aprovar feedback retido | ADM | Baixa | ? | ? | ? |
