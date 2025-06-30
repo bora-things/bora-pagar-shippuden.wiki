@@ -20,7 +20,7 @@
 | [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN18 | Visualizar Usuários | Discente | Média | ? | ? | ? |
 | [#203](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN19 | Solicitar Amizade | Discente | Média | ? | ? | ? |
 | [#203](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN20 | ✅Aceitar Amizade | Discente | Alta | ? | ? | ? |
-| [#205](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN21 | Visualizar interesses de amigos | Discente | Alta | ? | ? | ? |
+| [#205](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN21 | ✅Visualizar interesses de amigos | Discente | Alta | ? | ? | ? |
 | [#206](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN22 | !!!Visualizar concorrência em turmas | Discente | Alta | ? | ? | ? |
 | [#204](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN23 | !Resolver conflito de horário entre turmas | Discente | Média | ? | ? | ? |
 | [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN24 | Visualizar perfil | Discente | Baixa | ? | ? | ? |
