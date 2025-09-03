@@ -7,7 +7,7 @@
 | [#173](https://github.com/bora-things/bora-pagar-shippuden/issues/173) | FUN05 |✅ Realizar login | Discente | Alta | 2 | 14/02 | ? |
 | [#196](https://github.com/bora-things/bora-pagar-shippuden/issues/196) | FUN06 |✅ Visualizar semestres | Discente | Alta | ? | ? | ? |
 | [#197](https://github.com/bora-things/bora-pagar-shippuden/issues/197) | FUN07 |✅ Buscar disciplina | Discente | Alta | ? | ? | ? |
-| [#197](https://github.com/bora-things/bora-pagar-shippuden/issues/197) | FUN08 | Detalhar disciplina | Discente | Alta | ? | ? | ? |
+| [#197](https://github.com/bora-things/bora-pagar-shippuden/issues/197) | FUN08 |✅ Detalhar disciplina | Discente | Alta | ? | ? | ? |
 | [#198](https://github.com/bora-things/bora-pagar-shippuden/issues/198) | FUN09 | Manter histórico de conversa | Simbora | Média | ? | ? | ? |
 | ? | FUN10 | Gerar relatório para departamento | ADM | Média | ? | ? | ? |
 | ? | FUN11 | Vincular perfil Bora Pagar no WhatsApp * | Discente | Baixa | ? | ? | ? |
