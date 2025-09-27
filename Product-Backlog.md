@@ -17,8 +17,8 @@
 | [#201](https://github.com/bora-things/bora-pagar-shippuden/issues/201) | FUN15 |✅ Demonstrar interesse em disciplina | Discente | Alta | ? | ? | ? |
 | ? | FUN16 | ✅Selecionar turma | Discente | Alta | ? | ? | ? |
 | ? | FUN17 | Visualizar temas frequentes em conversas com Simbora | Anônimo | Baixa | ? | ? | ? |
-| [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN18 | Visualizar Usuários | Discente | Média | ? | ? | ? |
-| [#203](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN19 | Solicitar Amizade | Discente | Média | ? | ? | ? |
+| [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN18 | ✅Visualizar Usuários | Discente | Média | ? | ? | ? |
+| [#203](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN19 | ✅Solicitar Amizade | Discente | Média | ? | ? | ? |
 | [#203](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN20 | ✅Aceitar Amizade | Discente | Alta | ? | ? | ? |
 | [#205](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN21 | ✅Visualizar interesses de amigos | Discente | Alta | ? | ? | ? |
 | [#206](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN22 | !!!Visualizar concorrência em turmas | Discente | Alta | ? | ? | ? |
