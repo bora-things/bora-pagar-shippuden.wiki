@@ -23,9 +23,4 @@
 | [#205](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN21 | ✅Visualizar interesses de amigos | Discente | Alta | ? | ? | ? |
 | [#206](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN22 | !!!Visualizar concorrência em turmas | Discente | Alta | ? | ? | ? |
 | [#204](https://github.com/bora-things/bora-pagar-shippuden/issues/203) | FUN23 | !Resolver conflito de horário entre turmas | Discente | Média | ? | ? | ? |
-| [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN24 | Visualizar perfil | Discente | Baixa | ? | ? | ? |
-| ? | FUN25 | Adicionar feedback para docente | Discente | Baixa | ? | ? | ? |
-| ? | FUN26 | Adicionar feedback para disciplina | Discente | Baixa | ? | ? | ? |
-| ? | FUN27 | Aprovar feedback retido | ADM | Baixa | ? | ? | ? |
-| ? | FUN28 | Visualizar feedbacks para disciplina | Discente | Baixa | ? | ? | ? |
-| ? | FUN29 | Visualizar feedbacks para docente | Discente | Baixa | ? | ? | ? |
+| [#202](https://github.com/bora-things/bora-pagar-shippuden/issues/202) | FUN24 | ✅Visualizar perfil | Discente | Baixa | ? | ? | ? |
